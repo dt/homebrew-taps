@@ -1,8 +1,8 @@
 class Fclones < Formula
   desc "Efficient duplicate file finder and remover (dt fork)"
   homepage "https://github.com/dt/fclones"
-  url "https://github.com/dt/fclones/releases/download/v0.35.0-dt.1/fclones-v0.35.0-dt.1-darwin-arm64.tar.gz"
-  sha256 "1ee650f060050dff094453ca1a7022eb9149c15d04417b2e37e1cc21eec3348e"
+  url "https://github.com/dt/fclones/releases/download/v0.35.0-dt.2/fclones-v0.35.0-dt.2-darwin-arm64.tar.gz"
+  sha256 "b0208e3319a5abd62ce528bee20e10aaebd6ff3072e96a5a2c821c6faecf81e5"
   license "MIT"
 
   def install
